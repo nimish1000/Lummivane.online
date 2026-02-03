@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pivvot | Innovative Solutions Platform",
-  description: "Pivvot - Your trusted partner in innovative solutions and cutting-edge technology for modern businesses.",
+  title: "Lumivane | Advanced Technology Solutions",
+  description: "Lumivane - Your trusted partner in advanced technology solutions and innovative digital experiences for modern businesses.",
 };
 
 export default function RootLayout({

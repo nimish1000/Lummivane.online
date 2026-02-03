@@ -57,8 +57,8 @@ export default function Home() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-xl text-muted-foreground max-w-[700px] leading-relaxed"
             >
-              Pivvot specializes in cutting-edge technology solutions across diverse sectors,
-              delivering innovative growth and exceptional results for modern businesses.
+              Lumivane specializes in advanced technology solutions across diverse sectors,
+              delivering innovative digital experiences and exceptional results for modern businesses.
             </motion.p>
 
             <motion.div
